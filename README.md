@@ -77,7 +77,7 @@ I believe in making complex technical concepts accessible and helping others bui
 I'm open to collaborating on interesting projects, contributing to open-source initiatives, sharing technical knowledge, and exploring opportunities in Data Analytics, Data Science, and Machine Learning.
 
 - **GitHub:** [github.com/smilegbolahan](https://github.com/smilegbolahan)
-- **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/muiz-yusuf/)
+- **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/muiz-yusuf-07262b184/)
 - **Email:** yusufmuiz75@gmail.com
 
 ---
