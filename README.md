@@ -1,10 +1,10 @@
 # Hi, I'm Muiz Yusuf 
 
-### Senior Data Analyst | Business Analyst | Data Scientist | Machine Learning Engineer | Technical Educator
+### Senior Data Analyst | Business Analyst | Data Scientist | Machine Learning Engineer 
 
 I'm a Computer Science graduate passionate about transforming raw data into meaningful insights, building intelligent solutions, and using technology to solve real-world problems.
 
-With over 7 years of experience across software development, data analytics, machine learning, and technical education, I combine practical technical expertise with a strong commitment to continuous learning, innovation, and knowledge sharing.
+With over 7 years of experience across software development, data analytics and machine learning, I combine practical technical expertise with a strong commitment to continuous learning, innovation, and knowledge sharing.
 
 I enjoy working with data, developing predictive models, building interactive dashboards, and creating solutions that support better business decisions.
 
